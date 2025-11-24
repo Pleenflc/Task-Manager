@@ -1,0 +1,21 @@
+/nbproject/private/
+/nbproject/Makefile-*.mk
+/nbproject/Package-*.bash
+/nbproject/jenkins-build.xml
+
+ /build/
+ /dist/
+ /out/
+
+/target/
+/.gradle/
+/build/
+
+*.log
+tmp/
+cache/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
